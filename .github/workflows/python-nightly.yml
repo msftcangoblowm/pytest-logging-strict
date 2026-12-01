@@ -72,7 +72,7 @@ jobs:
         echo "tag=$(git describe --tags)" >> $GITHUB_OUTPUT
 
     - name: Install ${{ matrix.python-version }} with deadsnakes
-      uses: deadsnakes/action@1739fc024473bd7cced390c3e69e173e30853dc2
+      uses: deadsnakes/action@11a9601dbaa2fb9b92fd07b201c3fc8f48c85915
       if: "!startsWith(matrix.python-version, 'pypy-')"
       with:
         python-version: ${{ matrix.python-version }}
